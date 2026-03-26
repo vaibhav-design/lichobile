@@ -128,3 +128,5 @@ More information available [here](https://capacitorjs.com/docs/ios).
 ## Advanced setup
 
 See the [wiki](https://github.com/veloce/lichobile/wiki/Setting-up-the-app-using-a-local-setup-of-lichess).
+
+## Pushed new changes here
